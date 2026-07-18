@@ -1,0 +1,20 @@
+# Gradle
+.gradle/
+
+# Local configuration
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# Build output
+build/
+**/build/
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# Misc
+captures/
