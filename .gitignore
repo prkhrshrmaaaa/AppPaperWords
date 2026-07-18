@@ -18,3 +18,5 @@ build/
 
 # Misc
 captures/
+.kotlin/
+.agents/
